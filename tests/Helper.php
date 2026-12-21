@@ -35,7 +35,7 @@ class Helper
 
     private static string $privateStaticProperty = 'private static property'; // @phpstan-ignore property.onlyWritten
 
-    public function __construct(string $foo)
+    public function __construct(string $foo) // @phpstan-ignore constructor.unusedParameter
     {
         // @see \CrowdStar\Reflection\ReflectionTest::testCallNonStaticMethodWithoutObject()
         $foo = 'This parameter is present only to test calls to non-static private/protected methods.';
